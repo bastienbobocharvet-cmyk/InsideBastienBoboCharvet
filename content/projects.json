@@ -1,0 +1,161 @@
+{
+  "travelLearning": {
+    "title": {
+      "fr": "Apprendre en voyageant",
+      "en": "Learning through travel"
+    },
+    "subtitle": {
+      "fr": "Indonésie en solitaire & WWOOFing en Irlande",
+      "en": "Solo in Indonesia & WWOOFing in Ireland"
+    },
+    "photos": [
+      {
+        "src": "assets/indonesie.webp",
+        "alt": {
+          "fr": "Rizières et palmiers en Indonésie",
+          "en": "Rice fields and palm trees in Indonesia"
+        },
+        "label": {
+          "fr": "Indonésie · 19 ans",
+          "en": "Indonesia · Age 19"
+        }
+      },
+      {
+        "src": "assets/irlande.webp",
+        "alt": {
+          "fr": "Route rurale sous le ciel irlandais",
+          "en": "Rural road under the Irish sky"
+        },
+        "label": {
+          "fr": "Irlande · WWOOFing",
+          "en": "Ireland · WWOOFing"
+        }
+      }
+    ],
+    "paragraphs": {
+      "fr": [
+        "À 19 ans, j’ai choisi de partir seul en Indonésie. Cette expérience m’a permis de découvrir une autre manière de voyager, fondée sur l’autonomie, la curiosité et la capacité à s’adapter à des situations nouvelles.",
+        "Au printemps suivant, j’ai poursuivi cette démarche à travers une expérience de WWOOFing en Irlande, avec la volonté de découvrir un pays autrement, en partageant le quotidien de ses habitants.",
+        "Ces expériences constituent pour moi une autre forme d’apprentissage, complémentaire à mes études."
+      ],
+      "en": [
+        "At 19, I chose to travel alone to Indonesia. That experience introduced me to another way of traveling, built on autonomy, curiosity, and adapting to unfamiliar situations.",
+        "The following spring, I continued along that path through a WWOOFing experience in Ireland, wanting to discover a country differently by sharing the daily life of its residents.",
+        "Those experiences represent another form of education for me, complementing my university studies."
+      ]
+    }
+  },
+  "scouting": {
+    "title": {
+      "fr": "Engagement et scoutisme",
+      "en": "Commitment & Scouting"
+    },
+    "role": {
+      "fr": "Chef Scout — Bénévole",
+      "en": "Scout Leader — Volunteer"
+    },
+    "location": "Toulon, France",
+    "period": {
+      "fr": "Septembre 2017 – Août 2022",
+      "en": "September 2017 – August 2022"
+    },
+    "dimensions": [
+      { "fr": "Esprit collectif", "en": "Team spirit" },
+      { "fr": "Responsabilité", "en": "Responsibility" },
+      { "fr": "Autonomie", "en": "Autonomy" },
+      { "fr": "Transmission", "en": "Mentoring & transmission" }
+    ],
+    "points": {
+      "fr": [
+        "Développement de compétences en leadership et coordination d’équipe à travers la gestion d’activités de groupe.",
+        "Expérience en délégation de tâches, résolution de problèmes et cohésion d’équipe."
+      ],
+      "en": [
+        "Developed leadership and team coordination skills through organizing group activities.",
+        "Experience in task delegation, problem-solving, and building team cohesion."
+      ]
+    },
+    "photos": []
+  },
+  "digitalLab": {
+    "title": {
+      "fr": "Créer et expérimenter",
+      "en": "Creating & experimenting"
+    },
+    "subtitle": {
+      "fr": "Projets personnels et intelligence artificielle",
+      "en": "Personal projects & artificial intelligence"
+    },
+    "paragraphs": {
+      "fr": [
+        "J’aime également explorer les possibilités offertes par les nouvelles technologies, notamment l’intelligence artificielle.",
+        "J’ai commencé à créer des outils répondant à des besoins concrets, en particulier dans le domaine de l’entraînement sportif et de la course à pied.",
+        "Ces projets représentent pour moi une manière d’expérimenter, d’apprendre de manière autonome et de transformer une idée en solution utilisable."
+      ],
+      "en": [
+        "I also enjoy exploring what new technologies make possible, especially artificial intelligence.",
+        "I began building tools to solve practical needs, particularly around sports training and running.",
+        "These projects are a way for me to experiment, learn independently, and turn an idea into a usable tool."
+      ]
+    },
+    "items": [
+      {
+        "id": "training-planner",
+        "name": {
+          "fr": "Outils de planification d’entraînement sportif",
+          "en": "Athletic training planning tools"
+        },
+        "description": {
+          "fr": "Expérimentation d’outils assistés par l’intelligence artificielle pour structurer des cycles d’entraînement en course à pied.",
+          "en": "Experimentation with AI-assisted tools to structure running training blocks."
+        },
+        "objective": {
+          "fr": "Adapter les séances hebdomadaires aux objectifs de distance et de régularité.",
+          "en": "Adapt weekly sessions around distance and consistency goals."
+        },
+        "status": { "fr": "Expérimentation personnelle", "en": "Personal experiment" },
+        "date": "",
+        "screenshot": "",
+        "link": ""
+      },
+      {
+        "id": "pace-calculator",
+        "name": {
+          "fr": "Calculateurs d’allures de course",
+          "en": "Running pace calculators"
+        },
+        "description": {
+          "fr": "Conception d’outils de calcul pour convertir temps cible, allure au kilomètre et temps de passage.",
+          "en": "Tools built to convert target finish times, per-kilometer pace, and split benchmarks."
+        },
+        "objective": {
+          "fr": "Préparer les allures de course de façon simple et précise.",
+          "en": "Prepare race pacing simply and accurately."
+        },
+        "status": { "fr": "Expérimentation personnelle", "en": "Personal experiment" },
+        "date": "",
+        "screenshot": "",
+        "link": ""
+      },
+      {
+        "id": "digital-experiments",
+        "name": {
+          "fr": "Expérimentation de solutions numériques",
+          "en": "Digital solution experiments"
+        },
+        "description": {
+          "fr": "Tests continus d’outils et de workflows numériques pour automatiser de petits besoins quotidiens.",
+          "en": "Ongoing exploration of digital tools and workflows to solve small everyday problems."
+        },
+        "objective": {
+          "fr": "Apprendre par la pratique et passer de l’idée au prototype fonctionnel.",
+          "en": "Learn by doing and move from an idea to a working prototype."
+        },
+        "status": { "fr": "En cours", "en": "Ongoing" },
+        "date": "",
+        "screenshot": "",
+        "link": ""
+      }
+    ]
+  }
+}

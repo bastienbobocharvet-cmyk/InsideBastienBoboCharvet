@@ -1,0 +1,69 @@
+{
+  "photos": {
+    "toulon": {
+      "src": "assets/toulon.webp",
+      "alt": {
+        "fr": "Coucher de soleil sur la rade de Toulon, ma ville d'origine",
+        "en": "Sunset over the bay of Toulon, my hometown"
+      },
+      "caption": {
+        "fr": "Toulon — Mes origines",
+        "en": "Toulon — My roots"
+      }
+    },
+    "paris": {
+      "src": "assets/paris.webp",
+      "alt": {
+        "fr": "La Tour Eiffel au crépuscule à Paris",
+        "en": "The Eiffel Tower at twilight in Paris"
+      },
+      "caption": {
+        "fr": "Paris — Un nouvel environnement",
+        "en": "Paris — A new environment"
+      }
+    },
+    "portraitNaturel": {
+      "src": "assets/portrait-naturel.webp",
+      "alt": {
+        "fr": "Portrait personnel de Bastien",
+        "en": "Personal portrait of Bastien"
+      },
+      "caption": {
+        "fr": "Au quotidien",
+        "en": "Everyday"
+      }
+    }
+  },
+  "lead": {
+    "fr": [
+      "Je suis né et j’ai grandi à Toulon, dans le sud de la France. C’est dans cet environnement que se sont développées deux valeurs qui occupent aujourd’hui une place importante dans ma vie : le goût du travail et la curiosité, notamment à travers les voyages.",
+      "Paris a longtemps représenté pour moi une ville à découvrir, mais également un environnement dans lequel je souhaitais pouvoir évoluer et concrétiser mes ambitions. Lorsque l’occasion d’y poursuivre mes études s’est présentée, je l’ai saisie."
+    ],
+    "en": [
+      "I was born and raised in Toulon, in the south of France. It was in that environment that two values central to my life took shape: a strong work ethic and curiosity, especially through travel.",
+      "For a long time, Paris represented both a city to discover and an environment where I wanted to grow and pursue my ambitions. When the opportunity to study there arose, I took it."
+    ]
+  },
+  "expanded": {
+    "fr": [
+      "Attiré depuis longtemps par les chiffres, je me dirigeais initialement vers les métiers de la finance. Mon arrivée à l’université m’a cependant permis d’en découvrir une dimension qui correspond davantage à mes aspirations : la finance d’entreprise.",
+      "Les enseignements de comptabilité analytique suivis au cours de ma deuxième année, puis le stage qui leur a succédé, ont constitué un véritable tournant dans la construction de mon projet professionnel.",
+      "Mon parcours universitaire n’a toutefois pas été parfaitement linéaire.",
+      "À la suite d’un premier semestre difficile en deuxième année, j’ai été amené à remettre en question ma méthode de travail et mes priorités.",
+      "J’ai choisi de mettre cette période à profit pour prendre du recul, voyager, découvrir de nouveaux environnements et mieux comprendre les raisons de mes difficultés.",
+      "Ces expériences m’ont permis de gagner en autonomie, en maturité et en capacité d’adaptation.",
+      "J’ai ensuite repris ma deuxième année avec une approche différente et l’ai validée avec succès.",
+      "Cette étape m’a appris que la progression ne dépend pas uniquement des réussites, mais également de la capacité à tirer des enseignements de ses erreurs et à rebondir après un échec."
+    ],
+    "en": [
+      "Drawn to numbers for as long as I can remember, I initially leaned toward finance in a broad sense. Arriving at university, however, allowed me to discover a side that fits my aspirations much better: corporate finance.",
+      "The management accounting courses I took during my second year, followed by my internship, were a real turning point in shaping my career direction.",
+      "My academic path has not been entirely linear, however.",
+      "Following a difficult first semester in my second year, I had to reconsider my study methods and my priorities.",
+      "I chose to use that period to step back, travel, discover new environments, and understand the reasons behind my difficulties.",
+      "Those experiences helped me build greater autonomy, maturity, and adaptability.",
+      "I then resumed my second year with a different approach and completed it successfully.",
+      "That chapter taught me that progress does not come solely from success, but also from the ability to learn from mistakes and move forward after a setback."
+    ]
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "experiences": [
+    {
+      "id": "sheraton",
+      "featured": true,
+      "company": "Le Centre Sheraton Montréal",
+      "location": {
+        "fr": "Montréal, Québec, Canada",
+        "en": "Montréal, Québec, Canada"
+      },
+      "role": {
+        "fr": "Stage d’été — Contrôle de gestion financière",
+        "en": "Summer Intern — Financial Controlling"
+      },
+      "period": {
+        "fr": "Juin 2026 – Juillet 2026",
+        "en": "June 2026 – July 2026"
+      },
+      "duration": {
+        "fr": "1,5 mois",
+        "en": "1.5 months"
+      },
+      "logo": "",
+      "photo": "assets/stage-finance.webp",
+      "photoAlt": {
+        "fr": "Au Centre Sheraton Montréal durant mon stage en contrôle de gestion financière",
+        "en": "At Le Centre Sheraton Montréal during my financial controlling internship"
+      },
+      "summary": {
+        "fr": "Stage de 1,5 mois en contrôle de gestion financière sous la supervision du directeur financier. L’expérience qui m’a le plus fait évoluer personnellement et qui a précisé mon intérêt pour la finance d’entreprise.",
+        "en": "A 1.5-month internship in financial controlling under the supervision of the Director of Finance. The experience that contributed the most to my personal growth and clarified my interest in corporate finance."
+      },
+      "missions": {
+        "fr": [
+          "Stage de 1,5 mois en contrôle de gestion financière au Centre Sheraton Montréal, sous la supervision du directeur financier.",
+          "Supervision des actifs, revenus et dépenses de l’hôtel ; découverte des métiers de la comptabilité hôtelière (dont l’audit quotidien) et des fonctions clés (événements, direction).",
+          "Mise en forme de tableaux Excel de P&L sur plusieurs opérations et représentation du service comptabilité lors des réunions de chefs de services."
+        ],
+        "en": [
+          "Completed a 1.5-month financial controlling internship at Le Centre Sheraton Montréal under the supervision of the Director of Finance.",
+          "Monitored hotel assets, revenues, and expenses; gained insight into hospitality accounting (including daily audit) and key departments such as events and executive management.",
+          "Structured Excel P&L statements across multiple operations and represented the accounting department during department head meetings."
+        ]
+      },
+      "workEnvironment": {
+        "fr": "Immersion au sein d’un grand hôtel international à Montréal, en lien direct avec la direction financière et les responsables opérationnels.",
+        "en": "Immersion inside a major international hotel in Montréal, working closely with financial leadership and operational department heads."
+      },
+      "professionalLearnings": {
+        "fr": "Application concrète de la comptabilité analytique et du suivi de P&L sur des opérations réelles, et compréhension du lien direct entre chiffres financiers et décisions opérationnelles.",
+        "en": "Hands-on application of management accounting and P&L tracking on live operations, connecting financial figures directly to operational decisions."
+      },
+      "personalLearnings": {
+        "fr": "Gain d’assurance en représentation d’équipe lors des réunions de chefs de services, dans un contexte professionnel nord-américain exigeant.",
+        "en": "Built confidence representing the finance team during department head meetings in a fast-paced North American hospitality environment."
+      }
+    },
+    {
+      "id": "comptoir-corse",
+      "featured": false,
+      "company": "Comptoir Corse",
+      "location": {
+        "fr": "Toulon, France",
+        "en": "Toulon, France"
+      },
+      "role": {
+        "fr": "Job d’été",
+        "en": "Summer Job"
+      },
+      "period": {
+        "fr": "Juin 2024 – Juillet 2024",
+        "en": "June 2024 – July 2024"
+      },
+      "duration": {
+        "fr": "2 mois",
+        "en": "2 months"
+      },
+      "logo": "",
+      "photo": "",
+      "photoAlt": { "fr": "", "en": "" },
+      "summary": {
+        "fr": "Expérience terrain rythmée par des horaires stricts et des services intenses.",
+        "en": "Hands-on summer role shaped by strict schedules and high-tempo service."
+      },
+      "missions": {
+        "fr": [
+          "Développement de la ponctualité et de la gestion du temps grâce à des horaires stricts.",
+          "Capacité à travailler efficacement sous pression dans un environnement dynamique.",
+          "Renforcement de l’endurance mentale et physique par des heures de service intenses."
+        ],
+        "en": [
+          "Strengthened punctuality and time management under strict shift schedules.",
+          "Worked efficiently under pressure in a fast-paced environment.",
+          "Built mental and physical stamina through demanding service hours."
+        ]
+      },
+      "workEnvironment": { "fr": "", "en": "" },
+      "professionalLearnings": { "fr": "", "en": "" },
+      "personalLearnings": { "fr": "", "en": "" }
+    },
+    {
+      "id": "chanel",
+      "featured": false,
+      "company": "Chanel",
+      "location": {
+        "fr": "Paris, France",
+        "en": "Paris, France"
+      },
+      "role": {
+        "fr": "Job étudiant",
+        "en": "Student Job"
+      },
+      "period": {
+        "fr": "Septembre 2023 – Décembre 2023",
+        "en": "September 2023 – December 2023"
+      },
+      "duration": {
+        "fr": "4 mois",
+        "en": "4 months"
+      },
+      "logo": "",
+      "photo": "",
+      "photoAlt": { "fr": "", "en": "" },
+      "summary": {
+        "fr": "Accueil et gestion du flux client dans un environnement de luxe parisien.",
+        "en": "Client reception and flow coordination within a Parisian luxury environment."
+      },
+      "missions": {
+        "fr": [
+          "Renforcement des compétences relationnelles en accueillant des clients haut de gamme dans un environnement de luxe.",
+          "Expérience en gestion du flux client, assurant un service fluide et efficace."
+        ],
+        "en": [
+          "Strengthened interpersonal skills while welcoming high-end clientele in a luxury setting.",
+          "Managed client flow to ensure a seamless and attentive service experience."
+        ]
+      },
+      "workEnvironment": { "fr": "", "en": "" },
+      "professionalLearnings": { "fr": "", "en": "" },
+      "personalLearnings": { "fr": "", "en": "" }
+    }
+  ],
+  "fpaOrientation": {
+    "title": {
+      "fr": "Mon orientation professionnelle — Financial Planning & Analysis (FP&A)",
+      "en": "Career Focus — Financial Planning & Analysis (FP&A)"
+    },
+    "paragraphs": {
+      "fr": [
+        "Les métiers de la finance d’entreprise m’attirent particulièrement par leur dimension analytique et leur proximité avec les décisions opérationnelles.",
+        "Je souhaite évoluer vers un métier me permettant de comprendre les performances économiques d’une entreprise, d’analyser ses résultats et de participer à son pilotage financier."
+      ],
+      "en": [
+        "Corporate finance appeals to me for its analytical depth and its proximity to day-to-day operational decisions.",
+        "I aim to grow into a role where I can understand a company’s economic performance, analyze its results, and contribute to financial steering."
+      ]
+    },
+    "interestsLabel": {
+      "fr": "Centres d’intérêt professionnels",
+      "en": "Professional areas of interest"
+    },
+    "interests": [
+      { "fr": "Analyse financière", "en": "Financial analysis" },
+      { "fr": "Construction budgétaire", "en": "Budgeting" },
+      { "fr": "Prévisions financières", "en": "Financial forecasting" },
+      { "fr": "Suivi de la performance", "en": "Performance tracking" },
+      { "fr": "Pilotage des indicateurs", "en": "KPI steering" },
+      { "fr": "Aide à la décision", "en": "Decision support" }
+    ]
+  }
+}

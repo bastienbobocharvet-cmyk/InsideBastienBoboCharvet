@@ -1,0 +1,133 @@
+{
+  "mainPhoto": {
+    "src": "assets/sorbonne.webp",
+    "alt": {
+      "fr": "Amphithéâtre de l'Université Paris 1 Panthéon-Sorbonne",
+      "en": "Lecture hall at Université Paris 1 Panthéon-Sorbonne"
+    }
+  },
+  "institution": "Université Paris 1 Panthéon-Sorbonne",
+  "program": {
+    "fr": "Licence 3ème année Gestion — Parcours Stratégie et Économie d’Entreprise (École de Management)",
+    "en": "3rd-year Bachelor in Management — Strategy and Business Economics track (School of Management)"
+  },
+  "narrative": {
+    "fr": [
+      "Mon choix de rejoindre l’Université Paris 1 Panthéon-Sorbonne s’inscrit notamment dans la continuité du parcours de mon frère, qui m’avait partagé son expérience positive de l’université, de la qualité de son enseignement et de son environnement académique.",
+      "Au fil de mes études, j’ai développé un intérêt particulier pour les disciplines quantitatives, notamment la comptabilité, les statistiques et les probabilités.",
+      "La comptabilité analytique occupe une place particulière dans mon parcours. Elle m’a permis de mieux comprendre comment les données financières peuvent devenir de véritables outils de décision, d’analyse et de pilotage au sein d’une entreprise.",
+      "Je souhaite poursuivre mes études en master afin d’approfondir ces compétences et de construire progressivement mon parcours vers les métiers de la finance d’entreprise."
+    ],
+    "en": [
+      "My decision to join Université Paris 1 Panthéon-Sorbonne followed in part from my brother’s own path there; he had shared his positive experience of the university, the quality of its teaching, and its academic environment.",
+      "Over the course of my studies, I developed a strong interest in quantitative disciplines, particularly accounting, statistics, and probability.",
+      "Management accounting holds a special place in my studies. It helped me understand how financial data becomes a practical tool for decision-making, analysis, and performance steering within a company.",
+      "I intend to pursue a master’s degree to deepen these skills and gradually build my path toward corporate finance."
+    ]
+  },
+  "degrees": [
+    {
+      "id": "sorbonne",
+      "institution": "Université Paris 1 Panthéon-Sorbonne",
+      "location": "Paris, France",
+      "period": {
+        "fr": "Septembre 2023 – Présent",
+        "en": "September 2023 – Present"
+      },
+      "title": {
+        "fr": "Licence 3ème année Gestion — Parcours Stratégie et Économie d’Entreprise",
+        "en": "Bachelor in Management (Year 3) — Strategy & Business Economics"
+      },
+      "details": {
+        "fr": "École de Management de la Sorbonne",
+        "en": "Sorbonne School of Management"
+      },
+      "logo": ""
+    },
+    {
+      "id": "fenelon",
+      "institution": "Cours Fénelon",
+      "location": "Toulon, France",
+      "period": {
+        "fr": "Septembre 2020 – Juin 2023",
+        "en": "September 2020 – June 2023"
+      },
+      "title": {
+        "fr": "Baccalauréat Général — Mention Bien",
+        "en": "French General Baccalaureate — Honours (Mention Bien)"
+      },
+      "details": {
+        "fr": "Spécialités : Économie, Mathématiques et Littérature britannique",
+        "en": "Specialties: Economics, Mathematics, and British Literature"
+      },
+      "logo": ""
+    }
+  ],
+  "academicInterests": [
+    { "fr": "Comptabilité financière", "en": "Financial Accounting" },
+    { "fr": "Comptabilité analytique", "en": "Management Accounting" },
+    { "fr": "Contrôle de gestion", "en": "Financial Controlling" },
+    { "fr": "Statistiques", "en": "Statistics" },
+    { "fr": "Probabilités", "en": "Probability" },
+    { "fr": "Finance d’entreprise", "en": "Corporate Finance" },
+    { "fr": "Analyse de la performance", "en": "Performance Analysis" }
+  ],
+  "certifications": [
+    {
+      "id": "jpmorgan",
+      "organization": "J.P. Morgan",
+      "date": { "fr": "Avril 2025", "en": "April 2025" },
+      "title": {
+        "fr": "Simulation de métier — Banque d’Investissement",
+        "en": "Job Simulation — Investment Banking"
+      }
+    },
+    {
+      "id": "goldman",
+      "organization": "Goldman Sachs",
+      "date": { "fr": "Avril 2025", "en": "April 2025" },
+      "title": {
+        "fr": "Simulation de métier — Gestion des risques",
+        "en": "Job Simulation — Risk Management"
+      }
+    }
+  ],
+  "languages": [
+    {
+      "name": { "fr": "Français", "en": "French" },
+      "level": { "fr": "Langue maternelle", "en": "Native" }
+    },
+    {
+      "name": { "fr": "Anglais", "en": "English" },
+      "level": { "fr": "B2 (TOEIC 870)", "en": "B2 (TOEIC 870)" }
+    },
+    {
+      "name": { "fr": "Espagnol", "en": "Spanish" },
+      "level": { "fr": "B1 (DELE)", "en": "B1 (DELE)" }
+    }
+  ],
+  "tools": ["Microsoft Excel", "Microsoft Word", "Microsoft PowerPoint"],
+  "chinaExchange": {
+    "university": "Renmin University of China",
+    "status": {
+      "fr": "Projet en cours",
+      "en": "Planned / In progress"
+    },
+    "isCompleted": false,
+    "photos": [],
+    "paragraphs": {
+      "fr": [
+        "Lorsque l’opportunité d’effectuer un échange universitaire à l’étranger s’est présentée, j’ai souhaité choisir une destination qui me permettrait de sortir réellement de mon environnement habituel.",
+        "La Chine représente pour moi l’occasion de découvrir une culture encore largement méconnue à mes yeux, de mieux comprendre son fonctionnement et de rencontrer des personnes dont les perspectives et les expériences diffèrent des miennes.",
+        "Sa place dans l’économie mondiale renforce également mon intérêt pour cette destination, tant sur le plan personnel qu’académique et professionnel.",
+        "Au-delà des enseignements universitaires, j’espère avant tout revenir de cette expérience avec une meilleure compréhension du pays, de sa population et de sa culture."
+      ],
+      "en": [
+        "When the opportunity to complete a university exchange abroad came up, I wanted to choose a destination that would genuinely take me outside my familiar environment.",
+        "China represents an opportunity to discover a culture largely unfamiliar to me, better understand how it works, and meet people whose perspectives and experiences differ from mine.",
+        "Its role in the global economy also reinforces my interest in this destination—personally, academically, and professionally.",
+        "Beyond university coursework, I hope above all to return from this experience with a deeper understanding of the country, its people, and its culture."
+      ]
+    }
+  }
+}

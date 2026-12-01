@@ -1,0 +1,144 @@
+{
+  "heroPhoto": {
+    "src": "assets/running-02.webp",
+    "alt": {
+      "fr": "Course en plein effort lors d'une compétition",
+      "en": "Running in full stride during a race"
+    }
+  },
+  "achievementPhoto": {
+    "src": "assets/running-01.webp",
+    "alt": {
+      "fr": "Arrivée d'un 20 km avec médaille et données Strava (20,00 km en 1 h 29 min, 4:28 /km)",
+      "en": "20 km finish with medal and Strava summary (20.00 km in 1h 29min, 4:28 /km)"
+    }
+  },
+  "narrative": {
+    "fr": [
+      "Je pratique la course à pied depuis plusieurs années, avec un engagement plus régulier depuis un an.",
+      "Ce qui était initialement une activité sportive est progressivement devenu un élément important de mon équilibre personnel.",
+      "La course à pied me permet de prendre du recul, d’évacuer le stress et de construire ma confiance à travers des objectifs concrets.",
+      "Le trail m’attire particulièrement par la diversité des environnements, l’exigence physique et la dimension mentale qu’il implique.",
+      "Au-delà des performances, j’apprécie surtout le processus de préparation : apprendre à être régulier, accepter les difficultés et progresser sur le long terme.",
+      "Le sport représente pour moi une manière de développer mon estime personnelle, de conserver ma motivation et de repousser progressivement mes limites."
+    ],
+    "en": [
+      "I have been running for several years, with a much more consistent commitment over the past year.",
+      "What started simply as a sport gradually became an important part of my personal balance.",
+      "Running gives me space to step back, clear my head, and build confidence through concrete goals.",
+      "Trail running appeals to me especially for its variety of terrain, physical demand, and mental focus.",
+      "Beyond race times, I value the preparation process most: learning consistency, accepting tough days, and improving over the long run.",
+      "Sport is a way for me to strengthen self-respect, stay motivated, and steadily expand my limits."
+    ]
+  },
+  "results": [
+    {
+      "id": "20km-route",
+      "title": {
+        "fr": "20 km sur route",
+        "en": "20 km road run"
+      },
+      "distance": "20,00 km",
+      "time": "1 h 29 min",
+      "pace": "4:28 /km",
+      "elevation": "78 m D+",
+      "date": "",
+      "ranking": "",
+      "photo": "assets/running-01.webp",
+      "story": {
+        "fr": "Temps et données issus de ma sortie 20 km enregistrée sur Strava.",
+        "en": "Time and metrics directly from my recorded 20 km Strava activity."
+      },
+      "stravaLink": ""
+    },
+    {
+      "id": "30km-route",
+      "title": {
+        "fr": "30 km parcourus sur route",
+        "en": "30 km road run"
+      },
+      "distance": "30 km",
+      "time": "",
+      "pace": "",
+      "elevation": "",
+      "date": "",
+      "ranking": "",
+      "photo": "",
+      "story": {
+        "fr": "Sortie longue sur route à l’entraînement pour bâtir l’endurance fondamentale.",
+        "en": "Long road run in training to build aerobic endurance."
+      },
+      "stravaLink": ""
+    },
+    {
+      "id": "trail-competitions",
+      "title": {
+        "fr": "Participation à plusieurs compétitions de trail",
+        "en": "Participation in several trail competitions"
+      },
+      "distance": "",
+      "time": "",
+      "pace": "",
+      "elevation": "",
+      "date": "",
+      "ranking": "",
+      "photo": "",
+      "story": {
+        "fr": "Expérience en course nature, gestion du dénivelé et de l’effort sur la durée.",
+        "en": "Experience in off-road racing, managing elevation and sustained effort."
+      },
+      "stravaLink": ""
+    },
+    {
+      "id": "trail-category-win",
+      "title": {
+        "fr": "Victoire dans ma catégorie lors d’un trail",
+        "en": "Category victory in a trail race"
+      },
+      "distance": "",
+      "time": "",
+      "pace": "",
+      "elevation": "",
+      "date": "",
+      "ranking": {
+        "fr": "1er de catégorie",
+        "en": "1st in category"
+      },
+      "photo": "",
+      "story": {
+        "fr": "Résultat obtenu sur l’une de mes participations en trail.",
+        "en": "Result achieved in one of my trail competitions."
+      },
+      "stravaLink": ""
+    }
+  ],
+  "nextChallenge": {
+    "title": {
+      "fr": "En route vers mon premier ultra-trail",
+      "en": "On the road to my first ultra-trail"
+    },
+    "status": {
+      "fr": "En préparation",
+      "en": "In preparation"
+    },
+    "targetPeriod": {
+      "fr": "Septembre – octobre 2027",
+      "en": "September – October 2027"
+    },
+    "description": {
+      "fr": "Un objectif de long terme pensé comme une progression patiente : volume régulier, travail en dénivelé et apprentissage de la gestion d’effort sur longue distance.",
+      "en": "A long-term goal approached through steady progression: consistent volume, elevation training, and learning endurance pacing."
+    },
+    "raceName": "",
+    "distance": "",
+    "elevation": "",
+    "milestones": []
+  },
+  "strava": {
+    "name": "Bastien Bobo Charvet",
+    "url": ""
+  },
+  "otherInterests": [
+    { "fr": "Formule 1", "en": "Formula 1" }
+  ]
+}

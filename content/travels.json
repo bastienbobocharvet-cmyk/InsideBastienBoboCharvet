@@ -1,0 +1,151 @@
+{
+  "intro": {
+    "fr": [
+      "Les voyages occupent une place centrale dans ma vie. Ils rythment mes projets et nourrissent ma curiosité depuis mon enfance.",
+      "J’ai eu l’occasion de découvrir plusieurs régions du monde, notamment l’Ouest américain, le Canada, le Sri Lanka, l’Indonésie et l’Irlande.",
+      "À 19 ans, j’ai décidé de partir seul en Indonésie. Cette expérience a marqué une nouvelle étape dans ma manière de voyager, en développant mon autonomie et ma capacité d’adaptation.",
+      "Au printemps suivant, j’ai choisi de découvrir l’Irlande à travers une expérience de WWOOFing, privilégiant une immersion dans le quotidien de ses habitants.",
+      "Mon projet d’échange universitaire en Chine s’inscrit dans cette même volonté de découvrir de nouvelles cultures et de mieux comprendre le monde qui m’entoure.",
+      "Pour moi, voyager représente bien plus qu’un loisir. C’est une manière d’apprendre, de sortir de mes habitudes et d’enrichir ma perception du monde."
+    ],
+    "en": [
+      "Travel holds a central place in my life. It shapes my projects and has fueled my curiosity since childhood.",
+      "I have had the chance to explore several regions of the world, including the American West, Canada, Sri Lanka, Indonesia, and Ireland.",
+      "At 19, I decided to travel alone to Indonesia. That trip marked a turning point in how I travel, strengthening my independence and adaptability.",
+      "The following spring, I chose to discover Ireland through WWOOFing, immersing myself in local daily life.",
+      "My planned university exchange in China reflects that same desire to encounter new cultures and better understand the world around me.",
+      "For me, travel is much more than leisure. It is a way to learn, step outside my habits, and broaden my perspective."
+    ]
+  },
+  "destinations": [
+    {
+      "id": "indonesie",
+      "featured": true,
+      "aspect": "landscape",
+      "name": {
+        "fr": "Indonésie",
+        "en": "Indonesia"
+      },
+      "subtitle": {
+        "fr": "Voyage seul à 19 ans",
+        "en": "Solo trip at 19"
+      },
+      "photo": "assets/indonesie.webp",
+      "alt": {
+        "fr": "Rizières verdoyantes sous les nuages tropicaux en Indonésie",
+        "en": "Lush green rice fields under tropical clouds in Indonesia"
+      },
+      "story": {
+        "fr": "À 19 ans, j’ai choisi de partir seul en Indonésie. Cette expérience a marqué une nouvelle étape dans ma manière de voyager, fondée sur l’autonomie, l’ouverture aux autres et la capacité à m’adapter à un environnement entièrement nouveau.",
+        "en": "At 19, I chose to travel solo to Indonesia. It marked a turning point in how I travel—built on independence, openness to others, and adapting to an entirely unfamiliar environment."
+      },
+      "gallery": []
+    },
+    {
+      "id": "irlande",
+      "featured": true,
+      "aspect": "portrait",
+      "name": {
+        "fr": "Irlande",
+        "en": "Ireland"
+      },
+      "subtitle": {
+        "fr": "Expérience de WWOOFing · Mars – Avril 2025",
+        "en": "WWOOFing experience · March – April 2025"
+      },
+      "photo": "assets/irlande.webp",
+      "alt": {
+        "fr": "Petite route de campagne irlandaise traversant la lande",
+        "en": "Quiet Irish country road crossing the coastal moorland"
+      },
+      "story": {
+        "fr": "Une immersion en WWOOFing en Irlande, notamment en tant que volontaire au sanctuaire My Lovely Pig Rescue à Coonagh (soins aux cochons, chevaux et moutons). Une façon exigeante et concrète de partager le quotidien local et de communiquer dans une langue étrangère.",
+        "en": "An immersive WWOOFing stay in Ireland, including volunteering at My Lovely Pig Rescue in Coonagh (caring for pigs, horses, and sheep). A grounded way to share local daily life and adapt to communicating in another language."
+      },
+      "gallery": []
+    },
+    {
+      "id": "usa-ouest",
+      "featured": false,
+      "aspect": "portrait",
+      "name": {
+        "fr": "Ouest américain",
+        "en": "American West"
+      },
+      "subtitle": {
+        "fr": "Grands espaces de l’Ouest",
+        "en": "Wide landscapes of the West"
+      },
+      "photo": "assets/usa-ouest.webp",
+      "alt": {
+        "fr": "Formation rocheuse désertique dans l'Ouest américain",
+        "en": "Desert sandstone butte in the American West"
+      },
+      "story": {
+        "fr": "Découverte des paysages désertiques et des grands espaces de l’Ouest américain.",
+        "en": "Discovering the desert landscapes and vast horizons of the American West."
+      },
+      "gallery": []
+    },
+    {
+      "id": "canada",
+      "featured": false,
+      "aspect": "landscape",
+      "name": {
+        "fr": "Canada",
+        "en": "Canada"
+      },
+      "subtitle": {
+        "fr": "Montréal & grands horizons",
+        "en": "Montréal & northern horizons"
+      },
+      "photo": "assets/canada.webp",
+      "alt": {
+        "fr": "Vue panoramique sur le centre-ville de Montréal",
+        "en": "Panoramic skyline view of downtown Montréal"
+      },
+      "story": {
+        "fr": "Découverte du Canada et de Montréal, une ville où j’ai ensuite eu l’opportunité de réaliser mon stage d’été en contrôle de gestion financière.",
+        "en": "Discovering Canada and Montréal, a city where I later returned for my summer internship in financial controlling."
+      },
+      "gallery": []
+    },
+    {
+      "id": "sri-lanka",
+      "featured": false,
+      "aspect": "portrait",
+      "name": {
+        "fr": "Sri Lanka",
+        "en": "Sri Lanka"
+      },
+      "subtitle": {
+        "fr": "Côte et rencontres",
+        "en": "Coastline & encounters"
+      },
+      "photo": "assets/sri-lanka.webp",
+      "alt": {
+        "fr": "Plage bordée de cocotiers au Sri Lanka",
+        "en": "Palm-lined sandy beach in Sri Lanka"
+      },
+      "story": {
+        "fr": "Découverte du Sri Lanka, de ses paysages côtiers et d’une culture accueillante.",
+        "en": "Discovering Sri Lanka, its coastal landscapes, and welcoming culture."
+      },
+      "gallery": []
+    }
+  ],
+  "upcomingProject": {
+    "name": {
+      "fr": "Chine — Renmin University of China",
+      "en": "China — Renmin University of China"
+    },
+    "status": {
+      "fr": "Projet d’échange universitaire",
+      "en": "Planned university exchange"
+    },
+    "description": {
+      "fr": "Destination envisagée dans le cadre de mon projet d’échange universitaire. Elle ne rejoindra la liste des destinations visitées qu’une fois l’échange réalisé.",
+      "en": "Planned destination for my university exchange project. It will move into the visited gallery once the exchange takes place."
+    }
+  }
+}

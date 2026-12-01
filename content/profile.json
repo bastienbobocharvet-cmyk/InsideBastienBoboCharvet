@@ -1,0 +1,28 @@
+{
+  "firstName": "Bastien",
+  "fullName": "Bastien Bobo Charvet",
+  "siteName": "InsideBastienBoboCharvet",
+  "birthDate": "2005-06-29",
+  "portraitPro": "assets/portrait-pro.webp",
+  "signatureLight": "assets/signature.png",
+  "signatureDark": "assets/signature-white.png",
+  "cvUrl": "",
+  "intro": {
+    "fr": [
+      "Originaire de Toulon, j’ai aujourd’hui {{age}} ans et je poursuis mes études en gestion à l’Université Paris 1 Panthéon-Sorbonne.",
+      "Attiré depuis longtemps par les chiffres, j’ai progressivement développé un intérêt particulier pour la finance d’entreprise, l’analyse de la performance et la compréhension des mécanismes qui accompagnent les décisions stratégiques.",
+      "Mon parcours s’est également construit en dehors des salles de cours, à travers mes expériences professionnelles, mes voyages et les défis sportifs que je me fixe.",
+      "Curieux de nature, j’aime découvrir de nouveaux environnements, sortir de mes habitudes et apprendre au contact de personnes aux parcours différents.",
+      "Qu’il s’agisse de partir seul à l’autre bout du monde, de préparer un défi sportif ou d’aborder une nouvelle expérience professionnelle, je cherche avant tout à progresser.",
+      "Ce site permet de découvrir une dimension plus personnelle de mon parcours, celle qu’un CV ne permet pas toujours de raconter."
+    ],
+    "en": [
+      "Originally from Toulon in the south of France, I am {{age}} years old and currently studying Management at Université Paris 1 Panthéon-Sorbonne.",
+      "Drawn to numbers from an early age, I gradually developed a strong interest in corporate finance, performance analysis, and understanding the mechanisms behind strategic decisions.",
+      "My path has also been shaped outside the lecture hall, through professional experiences, travel, and the athletic challenges I set for myself.",
+      "Curious by nature, I enjoy discovering new environments, stepping outside my routine, and learning from people with different backgrounds.",
+      "Whether traveling alone to the other side of the world, preparing for a race, or starting a new professional experience, my main focus is continuous progress.",
+      "This site shares a more personal dimension of my journey—the part that a traditional resume cannot always tell."
+    ]
+  }
+}

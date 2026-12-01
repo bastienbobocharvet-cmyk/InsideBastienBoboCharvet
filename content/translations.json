@@ -1,0 +1,172 @@
+{
+  "fr": {
+    "nav": {
+      "story": "Mon histoire",
+      "education": "Parcours",
+      "experience": "Expériences",
+      "beyond": "Au-delà",
+      "passions": "Passions",
+      "ambitions": "Ambitions",
+      "contact": "Contact"
+    },
+    "hero": {
+      "downloadCv": "Télécharger mon CV",
+      "scrollInvite": "Découvrir mon parcours"
+    },
+    "actions": {
+      "open": "Développer",
+      "close": "Refermer",
+      "readMore": "Lire la suite",
+      "readLess": "Réduire",
+      "backToTop": "Haut de page",
+      "viewOnStrava": "Voir sur Strava",
+      "viewProject": "Découvrir le projet"
+    },
+    "sections": {
+      "story": {
+        "kicker": "01 · Origines & parcours",
+        "title": "Mon histoire",
+        "subtitle": "De Toulon à Paris, apprendre à construire son cap."
+      },
+      "education": {
+        "kicker": "02 · Formation",
+        "title": "Mon parcours académique",
+        "subtitle": "Université Paris 1 Panthéon-Sorbonne & ouverture internationale.",
+        "degreesHeading": "Formations",
+        "interestsHeading": "Domaines d’intérêt académique",
+        "certificationsHeading": "Certifications",
+        "languagesHeading": "Langues & outils",
+        "chinaHeading": "Ouverture internationale — Chine"
+      },
+      "experience": {
+        "kicker": "03 · Expériences professionnelles",
+        "title": "Sur le terrain",
+        "subtitle": "De la rigueur du terrain à la finance d’entreprise.",
+        "missionsLabel": "Missions & apports",
+        "environmentLabel": "Environnement de travail",
+        "professionalLearningsLabel": "Enseignements professionnels",
+        "personalLearningsLabel": "Enseignements personnels"
+      },
+      "beyond": {
+        "kicker": "04 · Au-delà de mes études",
+        "title": "Apprendre autrement",
+        "subtitle": "Voyages en autonomie, engagement collectif et expérimentation numérique.",
+        "dimensionsLabel": "Repères humains",
+        "projectsObjectiveLabel": "Objectif"
+      },
+      "passions": {
+        "kicker": "05 · Mes passions",
+        "title": "Le sport et le dépassement de soi",
+        "subtitle": "Course à pied, trail et préparation patiente.",
+        "resultsHeading": "Mes réalisations sportives",
+        "challengeHeading": "Mon prochain défi",
+        "stravaLabel": "Profil Strava",
+        "stravaPending": "Profil Strava : Bastien Bobo Charvet (lien ajouté prochainement)",
+        "otherInterestLabel": "Autre centre d’intérêt"
+      },
+      "travels": {
+        "kicker": "06 · Carnet de voyage",
+        "title": "Les voyages et la découverte du monde",
+        "subtitle": "Cinq territoires découverts, et la suite en préparation.",
+        "upcomingLabel": "Prochain horizon",
+        "closeGallery": "Fermer le récit"
+      },
+      "ambitions": {
+        "kicker": "07 · Perspectives",
+        "title": "Mes ambitions"
+      },
+      "contact": {
+        "title": "Échanger",
+        "emailLabel": "E-mail",
+        "linkedinLabel": "LinkedIn",
+        "cvLabel": "Curriculum Vitae",
+        "note": "Site personnel d’extension de parcours · Sans suivi ni cookies publicitaires."
+      }
+    }
+  },
+  "en": {
+    "nav": {
+      "story": "My Story",
+      "education": "Education",
+      "experience": "Experience",
+      "beyond": "Beyond",
+      "passions": "Passions",
+      "ambitions": "Ambitions",
+      "contact": "Contact"
+    },
+    "hero": {
+      "downloadCv": "Download my CV",
+      "scrollInvite": "Explore my journey"
+    },
+    "actions": {
+      "open": "Expand",
+      "close": "Close",
+      "readMore": "Read more",
+      "readLess": "Show less",
+      "backToTop": "Back to top",
+      "viewOnStrava": "View on Strava",
+      "viewProject": "View project"
+    },
+    "sections": {
+      "story": {
+        "kicker": "01 · Origins & path",
+        "title": "My story",
+        "subtitle": "From Toulon to Paris, learning to set a clear direction."
+      },
+      "education": {
+        "kicker": "02 · Academics",
+        "title": "Academic background",
+        "subtitle": "Université Paris 1 Panthéon-Sorbonne & international outlook.",
+        "degreesHeading": "Degrees",
+        "interestsHeading": "Academic areas of focus",
+        "certificationsHeading": "Certifications",
+        "languagesHeading": "Languages & tools",
+        "chinaHeading": "International outlook — China"
+      },
+      "experience": {
+        "kicker": "03 · Professional experience",
+        "title": "In practice",
+        "subtitle": "From service discipline to corporate finance.",
+        "missionsLabel": "Missions & takeaways",
+        "environmentLabel": "Work environment",
+        "professionalLearningsLabel": "Professional takeaways",
+        "personalLearningsLabel": "Personal takeaways"
+      },
+      "beyond": {
+        "kicker": "04 · Beyond my studies",
+        "title": "Learning outside the classroom",
+        "subtitle": "Independent travel, community commitment, and digital building.",
+        "dimensionsLabel": "Core pillars",
+        "projectsObjectiveLabel": "Objective"
+      },
+      "passions": {
+        "kicker": "05 · Passions",
+        "title": "Sport and self-discipline",
+        "subtitle": "Running, trail racing, and patient preparation.",
+        "resultsHeading": "Athletic milestones",
+        "challengeHeading": "Next challenge",
+        "stravaLabel": "Strava profile",
+        "stravaPending": "Strava profile: Bastien Bobo Charvet (link coming soon)",
+        "otherInterestLabel": "Other interest"
+      },
+      "travels": {
+        "kicker": "06 · Travel journal",
+        "title": "Travel and discovering the world",
+        "subtitle": "Five regions explored, with the next chapter in preparation.",
+        "upcomingLabel": "Next horizon",
+        "closeGallery": "Close story"
+      },
+      "ambitions": {
+        "kicker": "07 · Looking ahead",
+        "title": "My ambitions"
+      },
+      "contact": {
+        "title": "Get in touch",
+        "emailLabel": "Email",
+        "linkedinLabel": "LinkedIn",
+        "cvLabel": "Resume / CV",
+        "note": "Personal background site · No tracking or advertising cookies."
+      }
+    }
+  }
+}
